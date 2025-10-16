@@ -1,0 +1,16 @@
+DirectoryIndex index.php
+Options -Indexes
+
+# Apache 2.4+ headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "no-referrer-when-downgrade"
+</IfModule>
+
+# Compatibility: gracefully ignore if module not present
+<IfModule !mod_headers.c>
+# no-op
+</IfModule>
+
+

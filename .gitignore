@@ -1,0 +1,24 @@
+# 환경변수 파일 (API 키 포함)
+.env
+.env.local
+
+# 업로드된 파일들
+uploads/*
+!uploads/.htaccess
+
+# 결과 파일들  
+results/*
+!results/.htaccess
+
+# 로그 파일들
+logs/*
+
+# 테스트 이미지들
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# OS 생성 파일들
+.DS_Store
+Thumbs.db
